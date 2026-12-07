@@ -1,0 +1,5 @@
+GPU: NVIDIA L4
+Input directory: data/large_input, images found: 2
+Processed Lena.pgm (512x512): kernels 0.0192 ms, GPU total incl. copies 0.4994 ms
+Processed sloth.png (1333x1000): kernels 0.0617 ms, GPU total incl. copies 0.6140 ms
+SUMMARY: 2 images, 1.60 megapixels, kernel time 0.081 ms, GPU time incl. copies 1.113 ms, kernel throughput 19726.3 MPix/s
